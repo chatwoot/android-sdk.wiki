@@ -1,4 +1,4 @@
-1. Create a website inbox, we will create a new type of inbox later.
+1. Create a website inbox, we will change this to Android inbox later
 2. SDK onLoad should call `<host>/widgets.json?website_token=${website_token}`, the token is the website inbox token created in step 1.
 
 You will get a response as follows
