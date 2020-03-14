@@ -23,7 +23,7 @@ You will get a response as follows
       "account_id": 1,
       "created_at": "2020-03-14T15:39:29.784Z",
       "updated_at": "2020-03-14T15:39:29.784Z",
-      "pubsub_token": "f371PxyYAtHh1LgSsb2GtcDV",
+      "pubsub_token": "f371PxyYAtHLgSsb2GtcDV",
       "additional_attributes": null
   }
 }
