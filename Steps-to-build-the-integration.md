@@ -11,7 +11,7 @@ You will get a response as follows
       "account_id": 1,
       "created_at": "2019-10-29T07:29:25.773Z",
       "updated_at": "2020-03-10T04:59:01.479Z",
-      "website_token": "4cWzuf9i9jxN9tbnv8K9STKU",
+      "website_token": "",
       "widget_color": "#009CE0"
   },
   "token": "eyJhbGciOiJIUzI1NiJ9.eyJzb3VyY2VfaWQiOiJlZWNmNjVhYi0wMDUwLTQzNmItYjg0ZS02MzQzMDMyNjdkNDIiLCJpbmJveF9pZCI6Mzd9.icFFkS9mW8L8heQQi7mccMULce7kf_QK5z9tX39IGzw",
