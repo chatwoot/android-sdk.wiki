@@ -14,7 +14,7 @@ You will get a response as follows
       "website_token": "",
       "widget_color": "#009CE0"
   },
-  "token": "eyJhbGciOiJIUzI1NiJ9.eyJzb3VyY2VfaWQiOiJlZWNmNjVhYi0wMDUwLTQzNmItYjg0ZS02MzQzMDMyNjdkNDIiLCJpbmJveF9pZCI6Mzd9.icFFkS9mW8L8heQQi7mccMULce7kf_QK5z9tX39IGzw",
+  "token": "eyJhbGciOiJIUzI1NiJ9.eyJzb3VyY2VfaWQiOiJlZWNmNjV0wMDUwLTQzNmItYjg0ZS02MzQzMDMyNjdkNDIiLCJpbmJveF9pZCI6Mzd9.icFFkS9mW8L8heQQi7mccMULce7kf_QK5z9tX39IGzw",
   "contact": {
       "id": 26093,
       "name": "bold-grass-107",
