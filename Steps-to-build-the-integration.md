@@ -34,21 +34,23 @@ You will get a response as follows
 <host>/widgets.json?website_token=${website_token}&cw_conversation=${token}
 ```
 
+***
+
 4. After you receive the payload in step 2. 
 
-4.1 To get the messages in the current conversation call.
+- 4.1 To get the messages in the current conversation call.
 
 ```
 /api/v1/widget/messages?website_token=${website_token}&cw_conversation=${token}
 ```
 
-4.2 To get the messages in the list of available agents.
+- 4.2 To get the messages in the list of available agents.
 
 ```
 /api/v1/widget/inbox_members?website_token=${website_token}
 ```
 
-4.3 To send a message use
+- 4.3 To send a message use
 
 ```js
 URL: POST `/api/v1/widget/messages?website_token=${website_token}&cw_conversation=${token}`,
